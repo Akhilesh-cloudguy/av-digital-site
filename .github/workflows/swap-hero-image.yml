@@ -1,0 +1,23 @@
+name: swap-hero-image
+on:
+  push:
+    paths:
+      - '.github/workflows/swap-hero-image.yml'
+permissions:
+  contents: write
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swap hero image
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          test -f img/6-about.jpg
+          git rm --quiet img/about.jpg
+          git mv img/6-about.jpg img/about.jpg
+          git rm --quiet .github/workflows/swap-hero-image.yml
+          git commit -m "Replace watermarked hero image with clean analytics image"
+          git push origin HEAD:main
