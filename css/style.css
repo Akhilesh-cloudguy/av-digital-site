@@ -1,13 +1,13 @@
 /********** AV Digital Marketing - Premium 2026 Agency Template **********/
 :root {
-    --primary: #0f62fe;
+    --primary: #85CED1;
     --primary-dark: #0043ce;
     --secondary: #4a5568;
     --light: #f8fafc;
     --dark: #0a1628;
     --navy: #0a1628;
     --navy-light: #1e3a5f;
-    --gradient-blue: linear-gradient(135deg, #0f62fe 0%, #4589ff 50%, #78a9ff 100%);
+    --gradient-blue: linear-gradient(135deg, #85CED1 0%, #85CED1 100%);
     --gradient-navy: linear-gradient(135deg, #0a1628 0%, #1e3a5f 100%);
     --body-bg: #ffffff;
     --border-subtle: rgba(10, 22, 40, 0.08);
@@ -646,4 +646,65 @@ h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-3, .display-4, .display
 /* Fix contact page Quick Links div */
 .quick-links-col {
     min-height: 1px;
+}
+
+
+/*** MOCKUP CHANGE 1+2 - navy About & Quote sections, Aqua Splash accents ***/
+/* accents: every bright blue -> Pantone 14-4812 Aqua Splash (#85CED1) */
+.btn-primary,
+.btn-outline-primary:hover { color: var(--navy) !important; }
+.btn-primary { box-shadow: 0 4px 14px rgba(133, 206, 209, 0.45); }
+.btn-primary:hover { box-shadow: 0 6px 20px rgba(133, 206, 209, 0.6); }
+.btn-primary i,
+.back-to-top i { color: var(--navy) !important; }
+.back-to-top { box-shadow: 0 4px 20px rgba(133, 206, 209, 0.45); }
+.footer .btn-square:hover,
+.footer .btn-square:hover i,
+.topbar-custom .btn-sm-square:hover,
+.topbar-custom .btn-sm-square:hover i { color: var(--navy) !important; }
+.copyright a:hover { color: var(--primary) !important; }
+.form-control:focus,
+.form-select:focus { box-shadow: 0 0 0 4px rgba(133, 206, 209, 0.25); }
+/* nav sits on white: aqua text is unreadable there, so the active item keeps navy text with an aqua underline */
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+    color: var(--navy) !important;
+    box-shadow: inset 0 -2px 0 var(--primary);
+}
+/* About section: white -> footer navy, full bleed, one continuous field */
+.about {
+    background: #0a1628 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding-top: 3rem;
+}
+.about .bg-white { background: transparent !important; box-shadow: none !important; }
+.about .section-title,
+.about h5 { color: #ffffff !important; }
+.about p:not(.section-label) { color: rgba(255, 255, 255, 0.78) !important; }
+.about li { color: rgba(255, 255, 255, 0.82); }
+/* Quote section sits inside .about: no background of its own, no seam */
+#quote { background: transparent !important; }
+/* footer too, so the run is one field */
+.footer { background: transparent !important; }
+/* no white strip between the hero and the run */
+.container-fluid.px-0.mb-5 { margin-bottom: 0 !important; }
+#quote .section-title { color: #ffffff !important; }
+#quote p:not(.section-label) { color: rgba(255, 255, 255, 0.78) !important; }
+#quote .bg-light { background: #f1f3fa !important; }
+#quote .bg-light h3 { color: var(--navy) !important; }
+
+/* Buttons follow the surface they sit on: original blue on light, aqua on navy */
+.navbar .btn-primary,
+#quote .btn-primary {
+    background: linear-gradient(135deg, #0f62fe 0%, #4589ff 50%, #78a9ff 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 14px rgba(15, 98, 254, 0.35);
+}
+
+.navbar .btn-primary:hover,
+#quote .btn-primary:hover {
+    background: linear-gradient(135deg, #0f62fe 0%, #4589ff 50%, #78a9ff 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 6px 20px rgba(15, 98, 254, 0.45);
 }
